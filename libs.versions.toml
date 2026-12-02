@@ -5,7 +5,7 @@ targetSdk = "37"
 minSdk = "28"
 
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 licensereport = "0.9.91"
 appcompat = "1.8.0"
 kotlinx-coroutines-android = "1.11.0"
